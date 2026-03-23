@@ -1,0 +1,27 @@
+# LLM
+ollama>=0.3.0
+
+# Memory
+qdrant-client>=1.9.0
+sentence-transformers>=3.0.0
+
+# Tools
+ddgs>=9.0.0
+
+# API
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+
+# Retry
+tenacity>=8.3.0
+
+# Data models & settings
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+
+# Terminal UI
+rich>=13.7.0
+
+# File handling
+pdfplumber>=0.11.0
